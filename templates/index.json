@@ -145,7 +145,7 @@
           "type": "collections",
           "settings": {
             "collection_list": [
-              "restock"
+              "restock-auto-test"
             ],
             "hide_collection_name": false,
             "button_label": "",
